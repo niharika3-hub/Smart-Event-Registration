@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Event Registration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>College Tech Event Registration</h1>
+
+    <form id="regForm">
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="mobile" placeholder="Mobile Number">
+
+        <select id="branch">
+            <option value="">Select Branch</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>MECH</option>
+        </select>
+
+        <select id="year">
+            <option value="">Select Year</option>
+            <option>1st Year</option>
+            <option>2nd Year</option>
+            <option>3rd Year</option>
+            <option>4th Year</option>
+        </select>
+
+        <h3>Select Events:</h3>
+        <label><input type="checkbox" value="500" class="event"> AI Workshop (₹500)</label>
+        <label><input type="checkbox" value="300" class="event"> Web Dev Workshop (₹300)</label>
+        <label><input type="checkbox" value="200" class="event"> Coding Contest (₹200)</label>
+
+        <h3>Total Fee: ₹<span id="total">0</span></h3>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <div id="summary" class="hidden"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
